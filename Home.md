@@ -1,1 +1,3 @@
-Welcome to the AcRustProject wiki!
+# プロジェクトの着手に寄せて
+
+僕たちは、先の見えない広大な海に漕ぎだしてしまったようだ...
